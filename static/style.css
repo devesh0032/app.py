@@ -1,0 +1,12 @@
+body {
+    background: #111;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+}
+
+nav a {
+    margin: 10px;
+    color: cyan;
+    text-decoration: none;
+}
